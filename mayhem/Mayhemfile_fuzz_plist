@@ -1,0 +1,9 @@
+project: savantenvs/sqlitebrowser
+target: fuzz_plist
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_plist/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_plist
+    libfuzzer: true
+    timeout: 10
